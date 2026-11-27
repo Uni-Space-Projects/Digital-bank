@@ -1,7 +1,7 @@
 # 🏦 Banca 360 - Prototipo de Banca Digital
 
 ![Estado](https://img.shields.io/badge/Estado-Completado-success)
-![Tecnologías](https://img.shields.io/badge/Tecnologías-HTML5%20%7C%20CSS3%20%7C%20Vanilla%20JS-blue)
+![Tecnologías](https://img.shields.io/badge/Tecnolog%C3%ADas-HTML5%20%7C%20CSS3%20%7C%20Vanilla%20JS-blue)
 
 **Banca 360** es un prototipo interactivo de una aplicación bancaria web, diseñado y construido desde cero **sin el uso de frameworks** ni dependencias externas. Su propósito es simular la experiencia de usuario de un portal bancario moderno, aplicando buenas prácticas de maquetación (HTML/CSS) y manipulación del DOM mediante JavaScript puro.
 
